@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: XBMC-Addons\n"
 "Report-Msgid-Bugs-To: alanwww1@xbmc.org\n"
 "POT-Creation-Date: 2014-10-26 17:05+0000\n"
-"PO-Revision-Date: 2026-12-07 12:00+0100\n"
+"PO-Revision-Date: 2026-12-24 12:00+0100\n"
 "Last-Translator: 3vtv\n"
 "Language-Team: POLISH\n"
 "Language: pl_PL\n"
@@ -1578,8 +1578,8 @@ msgstr "Zastępcze opisy fabuły w języku angielskim"
 
 #: /resources/settings.xml
 msgctxt "#32350"
-msgid "Fetch English plots when your language has none. Increases lookup time and database size."
-msgstr "Pobieraj opisy fabuły w języku angielskim, gdy brak ich w Twoim języku. Zwiększa to czas wyszukiwania i rozmiar bazy danych."
+msgid "Fetch English plots and biographies when your language has none. Increases lookup time and database size."
+msgstr "Pobieraj angielskie opisy fabuły i biografie, gdy brak ich w Twoim języku. Zwiększa to czas wyszukiwania i rozmiar bazy danych."
 
 #: /resources/lib/kodi/library.py
 msgctxt "#32351"
