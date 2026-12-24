@@ -1563,7 +1563,7 @@ msgstr ""
 
 #: /resources/settings.xml
 msgctxt "#32350"
-msgid "Fetch English plots when your language has none. Increases lookup time and database size."
+msgid "Fetch English plots and biographies when your language has none. Increases lookup time and database size."
 msgstr ""
 
 #: /resources/lib/kodi/library.py
